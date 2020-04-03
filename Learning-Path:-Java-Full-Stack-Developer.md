@@ -9,7 +9,7 @@
    - [Java Tutorials](https://docs.oracle.com/javase/tutorial/) by Oracle
 1. Java Concurrency deep dive
    - [Java Multithreading](https://courses.caveofprogramming.com/p/java-multithreading) by John Purcell
-   - [Java Tutorials](https://docs.oracle.com/javase/tutorial/) by Oracle
+   - [Java Tutorials](https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html) by Oracle
 1. User Interface (UI) programming
    - [HTML Tutorial](https://www.w3schools.com/html/default.asp) by w3schools
    - [CSS Tutorial](https://www.w3schools.com/css/default.asp) by w3schools
