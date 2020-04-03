@@ -15,7 +15,7 @@
    - [CSS Tutorial](https://www.w3schools.com/css/default.asp) by w3schools
    - [JavaScript Tutorial](https://www.w3schools.com/js/default.asp) by w3schools
    - [jQuery Tutorial](https://www.w3schools.com/jquery/default.asp) by w3schools
-1. Java API for RESTful Web Services (JAX-RS)
-   - [RESTful Web Services Tutorial](https://www.tutorialspoint.com/restful/index.htm) by Tutorialspoint
 1. Angular 9 programming
    - [Getting Started with Angular](https://angular.io/start) by Angular Team
+1. Java API for RESTful Web Services (JAX-RS)
+   - [RESTful Web Services Tutorial](https://www.tutorialspoint.com/restful/index.htm) by Tutorialspoint
